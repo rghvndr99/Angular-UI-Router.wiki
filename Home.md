@@ -19,7 +19,14 @@ Like if user needs 'multiple named route' or 'nested route'.
 There are certain other benefits of UI route that I will describe later.
 
 ## Difference between UI Route and ng-Route
-![Differences](https://i.stack.imgur.com/PkUq0.png)
+   There are following differences between ui-route and ng-route
+1. Module name for ui route is 'ui-route' while ng route is 'ng-Route'.
+1. ui-route uses $stateProvider and $urlRouteProvider as route provider while ng-route uses $routeProvider.
+1. ui-route uses 'ui-view' for view while ng-route uses 'ng-view'.
+1. It uses named template view while its not provided in ng-route.
+1. For link, ui-route uses 'ui-sref' but ng-route uses 'href'.
+1. In ui-route, you can get parameter using '$stateParams.id' while in ng-route ,you have to use '$routeParams.id'
+
 # code explanation
  The routing of an angular app is written in config page.The whole code is shown below
 ![](https://github.com/rghvndr99/Angular-UI-Router/blob/master/configuration.PNG)  
